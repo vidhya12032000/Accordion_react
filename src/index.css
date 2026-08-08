@@ -1,0 +1,42 @@
+.wrapper{
+display: flex;
+min-height: 100vh;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+gap:5px;
+
+}
+.wrapper button{
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(197, 223, 247);
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  font-weight: 600;
+}
+.wrapper button:hover{
+  background-color: aquamarine;
+}
+.accordion{
+  width:500px;
+  text-align: center;
+}
+.box{
+  background: rgb(169, 128, 23);
+  padding: 5px;
+  margin: 10px;
+  color:aliceblue;
+}
+.title{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.title span{
+  color: black;
+  font-weight: 800;
+  font-size: 26px;
+  cursor: pointer;
+}
